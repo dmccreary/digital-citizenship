@@ -1,7 +1,7 @@
 ---
 title: "Digital Devices Explorer"
 description: "Click on each device to find out whether it collects personal information about you — and what kind."
-image: digital-devices.png
+image: sims/digital-devices-explorer/digital-devices.png
 status: prototype
 social:
   cards: false

@@ -2,7 +2,7 @@
 hide:
    toc
 status: ready-for-testing
-image: learning-graph.png
+image: sims/graph-viewer/learning-graph.png
 social:
   cards: false
 ---
