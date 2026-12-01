@@ -6,6 +6,8 @@ og:image: img/cover.png
 twitter:image: img/cover.png
 hide:
   - toc
+social:
+  cards: false
 ---
 <style>
 .md-content__inner h1 {display: none !important;}

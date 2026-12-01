@@ -1,9 +1,9 @@
 ---
 title: "Skeptic or Cynic?"
 description: "An Explore-and-Quiz MicroSim that helps students tell the difference between healthy skeptical phrases and unhealthy cynical phrases."
-image: /sims/skeptic-or-cynic/skeptic-or-cynic.png
-og:image: /sims/skeptic-or-cynic/skeptic-or-cynic.png
-twitter:image: /sims/skeptic-or-cynic/skeptic-or-cynic.png
+image: sims/skeptic-or-cynic/skeptic-or-cynic.png
+og:image: sims/skeptic-or-cynic/skeptic-or-cynic.png
+twitter:image: sims/skeptic-or-cynic/skeptic-or-cynic.png
 social:
   cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: "The Three-Legged Stool"
 description: "An interactive visual metaphor showing the three things every digital citizen needs — Opportunities, Responsibilities, and Rights. Click each leg to learn what it means, then see what happens when one is missing."
-image: /sims/three-legged-stool/three-legged-stool.png
-og:image: /sims/three-legged-stool/three-legged-stool.png
-twitter:image: /sims/three-legged-stool/three-legged-stool.png
+image: sims/three-legged-stool/three-legged-stool.png
+og:image: sims/three-legged-stool/three-legged-stool.png
+twitter:image: sims/three-legged-stool/three-legged-stool.png
 social:
   cards: false
 ---

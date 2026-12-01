@@ -1,9 +1,9 @@
 ---
 title: "Browser Window Tour"
 description: "Click the parts of a pretend web browser to learn the names of the address bar, the URL, the search box, and the page area, and what each one does."
-image: /sims/browser-window-tour/browser-window-tour.png
-og:image: /sims/browser-window-tour/browser-window-tour.png
-twitter:image: /sims/browser-window-tour/browser-window-tour.png
+image: sims/browser-window-tour/browser-window-tour.png
+og:image: sims/browser-window-tour/browser-window-tour.png
+twitter:image: sims/browser-window-tour/browser-window-tour.png
 social:
   cards: false
 ---

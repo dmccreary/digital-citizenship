@@ -2,6 +2,9 @@
 hide:
    toc
 status: ready-for-testing
+image: learning-graph.png
+social:
+  cards: false
 ---
 # Learning Graph Viewer
 

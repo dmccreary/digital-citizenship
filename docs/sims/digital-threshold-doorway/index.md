@@ -1,11 +1,13 @@
 ---
 title: "Standing at the Digital Threshold"
 description: "Explore a picture of a student standing in a doorway between the everyday world and the digital world, and click each marker to learn about the digital threshold and the three steps of pause, think, act."
-image: /sims/digital-threshold-doorway/digital-threshold-doorway.png
-og:image: /sims/digital-threshold-doorway/digital-threshold-doorway.png
-twitter:image: /sims/digital-threshold-doorway/digital-threshold-doorway.png
+image: sims/digital-threshold-doorway/digital-threshold-doorway.png
+og:image: sims/digital-threshold-doorway/digital-threshold-doorway.png
+twitter:image: sims/digital-threshold-doorway/digital-threshold-doorway.png
 hide:
   - toc
+social:
+  cards: false
 ---
 
 <iframe src="main.html" height="600px" width="100%" scrolling="no"></iframe>

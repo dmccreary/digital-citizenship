@@ -1,9 +1,9 @@
 ---
 title: "The Four-Wheeled Wagon"
 description: "An interactive visual metaphor showing the four habits of a digital citizen — Etiquette, Ethics, Law, and Safety — as four wheels on a wagon. Click each wheel to learn what that habit means."
-image: /sims/four-habits-wagon/four-habits-wagon.png
-og:image: /sims/four-habits-wagon/four-habits-wagon.png
-twitter:image: /sims/four-habits-wagon/four-habits-wagon.png
+image: sims/four-habits-wagon/four-habits-wagon.png
+og:image: sims/four-habits-wagon/four-habits-wagon.png
+twitter:image: sims/four-habits-wagon/four-habits-wagon.png
 social:
   cards: false
 ---

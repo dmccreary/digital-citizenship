@@ -153,6 +153,7 @@ nav:
 theme:
   name: material
   custom_dir: overrides
+  variant: classic
   static_templates:
     - 404.html
   palette:
@@ -172,10 +173,13 @@ theme:
     - navigation.footer
     - content.action.edit
 
-# Image prompt files and other non-publishable markdown should be listed here
+# Image prompt files and other non-publishable markdown should be listed here.
+# Globs are substring-matched, so this also catches future *image-prompt*.md
+# scratch files without needing a per-file update. Deliberately NOT globbing
+# "*cover-prompt*.md" here: docs/prompts/cover-prompt.md is real, nav-linked
+# content (the AI prompt used to generate the cover image), not a scratch file.
 exclude_docs: |
-  sims/digital-devices-explorer/image-prompt.md
-  img/mascot/image-prompts.md
+  **/*image-prompt*.md
   learning-graph/index-template.md
 
 plugins:
@@ -184,7 +188,7 @@ plugins:
   - social
 
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - md_in_html
@@ -209,10 +213,6 @@ extra_javascript:
   - js/extra.js
   - js/config.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
-
-watch:
-  - docs
-  - mkdocs.yml
 
 copyright: Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 
