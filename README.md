@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/digital-citizenship/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fdigital--citizenship-blue?logo=github)](https://github.com/dmccreary/digital-citizenship)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -15,7 +16,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/digital-citizens
 
 ## Overview
 
-This is an interactive, AI-generated intelligent textbook on **Digital Citizenship** designed for Grade 5 students (ages 10-12) in ISD 197 (West St. Paul-Mendota Heights-Eagan Area Schools) in Minnesota. Built using MkDocs with the Material theme, it incorporates a learning graph with 265 concepts, interactive MicroSims built with p5.js, mini graphic novel stories, chapter quizzes, and AI-assisted content generation.
+This is an interactive, AI-generated intelligent textbook on **Digital Citizenship** designed for Grade 5 students (ages 10-12) in ISD 197 (West St. Paul-Mendota Heights-Eagan Area Schools) in Minnesota. Built using MkDocs with the Material theme (it also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it incorporates a learning graph with 265 concepts, interactive MicroSims built with p5.js, mini graphic novel stories, chapter quizzes, and AI-assisted content generation.
 
 The textbook is aligned to the **ISTE Student Standards** and follows Bloom's Taxonomy (2001 revision) for learning outcomes. It uses concept dependency graphs to ensure proper prerequisite sequencing across 17 chapters covering media balance, online safety, digital footprints, cyberbullying, misinformation, and critical thinking.
 
@@ -54,6 +55,7 @@ This project uses MkDocs with the Material theme:
 pip install mkdocs
 pip install mkdocs-material
 pip install mkdocs-glightbox
+pip install zensical   # the Rust-based successor to MkDocs
 ```
 
 ### Build and Serve Locally
@@ -62,15 +64,16 @@ Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+zensical serve
 ```
 
 Open your browser to `http://localhost:8000/digital-citizenship/`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Using the Book
 
@@ -161,6 +164,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library for interactive MicroSims
 - **[vis-network](https://visjs.org/)** — Network visualization library for the learning graph viewer
 - **[Claude AI](https://claude.ai)** by Anthropic — AI-assisted content generation
